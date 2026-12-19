@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>SUPER SOCCER | 3D Arcade Football</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden><div id="sb"><b class="bl">BLU</b><span id="s0">0</span><i id="tm">2:00</i><span id="s1">0</span><b class="rd">WHT</b></div>
+<div id="msg"></div><div class="bar" id="b0"><u></u></div><div class="bar" id="b1"><u></u></div>
+<button id="bs">SHOOT</button><button id="bp">PASS</button></div>
+<div id="menu"><h1>SUPER<br>SOCCER</h1>
+<div class="row"><label>CPU level <select id="lv"><option value="0.8">Easy</option><option value="0.95" selected>Normal</option><option value="1.1">Hard</option></select></label>
+<label>Match <select id="mn"><option value="1">1 min</option><option value="2" selected>2 min</option><option value="3">3 min</option></select></label></div>
+<button class="y" data-m="solo">Solo vs CPU</button><button class="b" data-m="two">2 Players, same screen</button>
+<div class="row"><button class="r" data-m="host">Host online</button><input id="code" maxlength="4" placeholder="CODE"><button class="w" data-m="guest">Join</button></div>
+<p id="info">Move WASD / arrows. Hold Space to charge a shot, Shift to pass or switch player.<br>2P: Blue WASD + F shoot + G pass. White arrows + K shoot + L pass.</p></div>
+<div id="end" hidden><h1 id="res"></h1><button class="y" onclick="location.reload()">Back to menu</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script>window.SS={}</script><script src="js/sim.js"></script><script src="js/render.js"></script><script src="js/net.js"></script><script src="js/main.js"></script>
+</body></html>
