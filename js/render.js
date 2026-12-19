@@ -12,10 +12,10 @@ bx(L*2+8,2,1,0,1,-W-.5,0x0b5fd1);bx(L*2+8,2,1,0,1,W+.5,0x17c964);
 [-1,1].forEach(s=>{const e=(W-GW)/2;[-1,1].forEach(q=>bx(1,2,e,s*(L+.5),1,q*(GW+e/2),q>0?0x1f8bff:0xffffff));
 [-1,1].forEach(q=>bx(.5,GH,.5,s*L,GH/2,q*GW,0xffffff));bx(.5,.5,GW*2,s*L,GH,0,0xffffff);bx(.3,GH,GW*2,s*(L+4),GH/2,0,0xcfd8e8).material.transparent=true;});
 const body=new T.CylinderGeometry(.6,.7,1.7,12),head=new T.SphereGeometry(.5,12,8),ring=new T.RingGeometry(1.1,1.4,24);
-const P=SS.pm=[];for(let k=0;k<8;k++){const t=k>3?1:0,gk=k%4==0,gr=new T.Group();
-gr.add(Object.assign(new T.Mesh(body,new T.MeshLambertMaterial({color:gk?(t?0x22d3a0:0xff9d00):t?0xf2fff8:0x1f8bff})),{position:new T.Vector3(0,1,0)}));
-gr.add(Object.assign(new T.Mesh(head,new T.MeshLambertMaterial({color:0xf2c9a0})),{position:new T.Vector3(0,2.2,0)}));
-gr.add(Object.assign(new T.Mesh(new T.BoxGeometry(.5,.3,.7),new T.MeshLambertMaterial({color:0x111111})),{position:new T.Vector3(0,.2,.7)}));
+const A=(g,m,x,y,z)=>{m.position.set(x,y,z);g.add(m)};const P=SS.pm=[];for(let k=0;k<8;k++){const t=k>3?1:0,gk=k%4==0,gr=new T.Group();
+A(gr,new T.Mesh(body,new T.MeshLambertMaterial({color:gk?(t?0x22d3a0:0xff9d00):t?0xf2fff8:0x1f8bff})),0,1,0);
+A(gr,new T.Mesh(head,new T.MeshLambertMaterial({color:0xf2c9a0})),0,2.2,0);
+A(gr,new T.Mesh(new T.BoxGeometry(.5,.3,.7),new T.MeshLambertMaterial({color:0x111111})),0,.2,.7);
 const rg=new T.Mesh(ring,new T.MeshBasicMaterial({color:0xb6ff3b,side:T.DoubleSide}));rg.rotation.x=-Math.PI/2;rg.position.y=.08;gr.add(rg);gr.ring=rg;sc.add(gr);P.push(gr)}
 const ball=new T.Mesh(new T.SphereGeometry(.8,16,12),new T.MeshLambertMaterial({color:0xffffff})),sh=new T.Mesh(new T.CircleGeometry(.8,16),new T.MeshBasicMaterial({color:0,transparent:true,opacity:.35}));
 sh.rotation.x=-Math.PI/2;sc.add(ball,sh);let cx=0;
